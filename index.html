@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIJC - 朋克科技风写歌平台</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+    <!-- 导航栏 -->
+    <nav class="fixed top-0 left-0 w-full bg-black bg-opacity-80 backdrop-blur-md z-50 border-b border-cyan-500">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold text-cyan-400">
+                    <span class="text-pink-500">AI</span>JC
+                </h1>
+                <span class="ml-2 text-xs bg-cyan-500 text-black px-2 py-1 rounded-full">BETA</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="hover:text-cyan-400 transition-colors">首页</a>
+                <a href="#features" class="hover:text-cyan-400 transition-colors">功能</a>
+                <a href="#demo" class="hover:text-cyan-400 transition-colors">演示</a>
+                <a href="#media" class="hover:text-cyan-400 transition-colors">媒体</a>
+                <a href="#about" class="hover:text-cyan-400 transition-colors">关于</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="pt-24 pb-16 relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-br from-black to-gray-900 opacity-80"></div>
+            <div class="grid grid-cols-12 gap-2 absolute inset-0">
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+                <div class="col-span-12 h-full border-r border-cyan-500/20"></div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                        <span class="text-pink-500">AI</span> 驱动的
+                        <br>
+                        <span class="text-cyan-400">朋克科技风</span> 写歌体验
+                    </h2>
+                    <p class="text-gray-300 mb-8 text-lg">
+                        为 20-30 岁的年轻人打造的智能音乐创作平台，
+                        融合未来科技与朋克精神，释放你的音乐潜能。
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button class="bg-gradient-to-r from-pink-500 to-cyan-500 text-black font-bold py-3 px-6 rounded-md hover:opacity-90 transition-opacity flex items-center">
+                            <i class="fa fa-music mr-2"></i> 立即创作
+                        </button>
+                        <button class="border border-cyan-500 text-cyan-400 font-bold py-3 px-6 rounded-md hover:bg-cyan-500/10 transition-colors flex items-center">
+                            <i class="fa fa-play-circle mr-2"></i> 观看演示
+                        </button>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="relative">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-pink-500 to-cyan-500 rounded-lg blur-lg opacity-70"></div>
+                        <div class="relative bg-gray-800 rounded-lg p-6 border border-cyan-500/30">
+                            <div class="flex justify-between items-center mb-4">
+                                <div class="flex space-x-2">
+                                    <div class="w-3 h-3 rounded-full bg-pink-500"></div>
+                                    <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                    <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                                </div>
+                                <span class="text-xs text-gray-400">AI Song Generator v1.0</span>
+                            </div>
+                            <div class="bg-gray-900 rounded p-4 mb-4">
+                                <div class="flex items-center mb-2">
+                                    <span class="text-pink-500 mr-2">></span>
+                                    <span class="text-gray-300">生成朋克风格歌曲</span>
+                                </div>
+                                <div class="flex items-center mb-2">
+                                    <span class="text-cyan-400 mr-2">AI:</span>
+                                    <span class="text-gray-300">正在分析音乐风格...</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="text-cyan-400 mr-2">AI:</span>
+                                    <span class="text-gray-300">歌曲生成完成！</span>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div class="flex items-center">
+                                    <i class="fa fa-volume-up text-cyan-400 mr-2"></i>
+                                    <span class="text-sm">音量: 80%</span>
+                                </div>
+                                <button class="bg-cyan-500 text-black font-bold py-2 px-4 rounded-md hover:opacity-90 transition-opacity" disabled>
+                                    保存歌曲
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 功能区域 -->
+    <section id="features" class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">
+                <span class="text-pink-500">强大</span> 功能
+                <span class="text-cyan-400"> 无限</span> 可能
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 功能卡片 1 -->
+                <div class="bg-gray-900 rounded-lg p-6 border border-cyan-500/30 hover:border-cyan-500 transition-colors">
+                    <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-cyan-500 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-magic text-black text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-cyan-400">智能风格分析</h3>
+                    <p class="text-gray-300">
+                        AI 深度分析朋克、电子等多种音乐风格，为你生成符合个人品味的原创歌曲。
+                    </p>
+                </div>
+                <!-- 功能卡片 2 -->
+                <div class="bg-gray-900 rounded-lg p-6 border border-cyan-500/30 hover:border-cyan-500 transition-colors">
+                    <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-cyan-500 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-sliders text-black text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-cyan-400">个性化定制</h3>
+                    <p class="text-gray-300">
+                        调整节奏、音色、歌词风格等参数，打造完全符合你想象的独特音乐作品。
+                    </p>
+                </div>
+                <!-- 功能卡片 3 -->
+                <div class="bg-gray-900 rounded-lg p-6 border border-cyan-500/30 hover:border-cyan-500 transition-colors">
+                    <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-cyan-500 rounded-full flex items-center justify-center mb-4">
+                        <i class="fa fa-share-alt text-black text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-cyan-400">一键分享</h3>
+                    <p class="text-gray-300">
+                        生成的歌曲可直接分享到社交媒体，与朋友一起欣赏你的创作成果。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 创作界面 -->
+    <section id="demo" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">
+                <span class="text-pink-500">开始</span> 你的
+                <span class="text-cyan-400"> 创作</span> 之旅
+            </h2>
+            <div class="bg-gray-800 rounded-lg p-6 border border-cyan-500/30">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- 左侧控制面板 -->
+                    <div class="lg:col-span-1">
+                        <h3 class="text-xl font-bold mb-4 text-cyan-400">创作设置</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-2">音乐风格</label>
+                                <select id="musicStyle" class="w-full bg-gray-900 border border-cyan-500/50 rounded-md px-3 py-2 text-gray-100">
+                                    <option>朋克摇滚</option>
+                                    <option>电子朋克</option>
+                                    <option>后朋克</option>
+                                    <option>赛博朋克</option>
+                                    <option>工业摇滚</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-2">歌曲主题</label>
+                                <input type="text" placeholder="输入歌曲主题" class="w-full bg-gray-900 border border-cyan-500/50 rounded-md px-3 py-2 text-gray-100">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-2">情绪</label>
+                                <div class="flex space-x-2">
+                                    <button class="flex-1 bg-gray-900 border border-cyan-500/50 rounded-md px-3 py-2 text-gray-100 hover:border-cyan-500 transition-colors">愤怒</button>
+                                    <button class="flex-1 bg-gray-900 border border-cyan-500/50 rounded-md px-3 py-2 text-gray-100 hover:border-cyan-500 transition-colors">叛逆</button>
+                                    <button class="flex-1 bg-gray-900 border border-cyan-500/50 rounded-md px-3 py-2 text-gray-100 hover:border-cyan-500 transition-colors">忧郁</button>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-300 mb-2">节奏速度</label>
+                                <input type="range" min="60" max="180" value="120" class="w-full accent-cyan-500">
+                                <div class="flex justify-between text-xs text-gray-400">
+                                    <span>慢</span>
+                                    <span>快</span>
+                                </div>
+                            </div>
+                            <button class="w-full bg-gradient-to-r from-pink-500 to-cyan-500 text-black font-bold py-3 px-6 rounded-md hover:opacity-90 transition-opacity">
+                                生成歌曲
+                            </button>
+                        </div>
+                    </div>
+                    <!-- 右侧预览面板 -->
+                    <div class="lg:col-span-2">
+                        <h3 class="text-xl font-bold mb-4 text-cyan-400">歌曲预览</h3>
+                        <div class="bg-gray-900 rounded-lg p-4 border border-cyan-500/30 mb-4">
+                            <div class="flex items-center mb-4">
+                                <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-cyan-500 rounded-md flex items-center justify-center mr-4">
+                                    <i class="fa fa-music text-black text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">未命名歌曲</h4>
+                                    <p class="text-sm text-gray-400">朋克摇滚 | 120 BPM</p>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <div class="flex items-center mb-2">
+                                    <span class="text-sm text-gray-400 w-20">时长</span>
+                                    <span class="text-sm">03:24</span>
+                                </div>
+                                <div class="flex items-center mb-2">
+                                    <span class="text-sm text-gray-400 w-20">调性</span>
+                                    <span class="text-sm">E 小调</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <span class="text-sm text-gray-400 w-20">歌词</span>
+                                    <span class="text-sm">AI 生成中...</span>
+                                </div>
+                            </div>
+                            <div class="bg-gray-800 rounded p-3">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-xs text-gray-400">0:00</span>
+                                    <span class="text-xs text-gray-400">3:24</span>
+                                </div>
+                                <div class="w-full bg-gray-700 rounded-full h-2 mb-4">
+                                    <div class="bg-gradient-to-r from-pink-500 to-cyan-500 h-2 rounded-full w-1/4"></div>
+                                </div>
+                                <div class="flex items-center justify-center space-x-6">
+                                    <button class="text-gray-400 hover:text-cyan-400 transition-colors">
+                                        <i class="fa fa-step-backward"></i>
+                                    </button>
+                                    <button class="w-12 h-12 bg-gradient-to-r from-pink-500 to-cyan-500 rounded-full flex items-center justify-center text-black">
+                                        <i class="fa fa-play"></i>
+                                    </button>
+                                    <button class="text-gray-400 hover:text-cyan-400 transition-colors">
+                                        <i class="fa fa-step-forward"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-end space-x-4">
+                            <button class="border border-cyan-500 text-cyan-400 font-bold py-2 px-4 rounded-md hover:bg-cyan-500/10 transition-colors">
+                                重新生成
+                            </button>
+                            <button class="bg-cyan-500 text-black font-bold py-2 px-4 rounded-md hover:opacity-90 transition-opacity">
+                                下载歌曲
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 媒体播放 -->
+    <section id="media" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">
+                <span class="text-pink-500">媒体</span> 中心
+                <span class="text-cyan-400"> 体验</span>
+            </h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- 视频播放模块 -->
+                <div class="bg-gray-800 rounded-lg p-6 border border-cyan-500/30">
+                    <h3 class="text-xl font-bold mb-4 text-cyan-400">视频演示</h3>
+                    <div class="relative">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-pink-500 to-cyan-500 rounded-lg blur-lg opacity-70"></div>
+                        <div class="relative bg-gray-900 rounded-lg overflow-hidden">
+                            <div class="aspect-w-16 aspect-h-9">
+                                <div class="w-full h-64 bg-gray-800 relative">
+                                    <video id="mainVideo" class="w-full h-full object-cover" src="video/1.MP4.mp4" preload="metadata">
+                                        您的浏览器不支持视频播放
+                                    </video>
+                                    <div id="videoOverlay" class="absolute inset-0 flex items-center justify-center cursor-pointer">
+                                        <div class="w-20 h-20 bg-gradient-to-r from-pink-500 to-cyan-500 rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+                                            <i class="fa fa-play text-black text-3xl"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-4">
+                                <h4 class="font-bold mb-2">朋克科技音乐电音视频播放</h4>
+                                <p class="text-sm text-gray-400 mb-4">体验 AIJC 平台带来的未来感音乐创作过程</p>
+                                <div class="flex justify-between items-center">
+                                    <div class="flex items-center">
+                                        <i class="fa fa-eye text-gray-400 mr-2"></i>
+                                        <span class="text-sm text-gray-400">1,245 次观看</span>
+                                    </div>
+                                    <button class="text-cyan-400 hover:text-pink-500 transition-colors">
+                                        <i class="fa fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 音乐播放模块 -->
+                <div class="bg-gray-800 rounded-lg p-6 border border-cyan-500/30">
+                    <h3 class="text-xl font-bold mb-4 text-cyan-400">热门歌曲</h3>
+                    <div class="space-y-4">
+                        <!-- 歌曲 1 -->
+                        <div class="bg-gray-900 rounded-lg p-4 border border-cyan-500/30 hover:border-cyan-500 transition-colors">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-cyan-500 rounded-md flex items-center justify-center mr-4">
+                                    <i class="fa fa-music text-black text-xl"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold">赛博朋克之夜</h4>
+                                    <p class="text-sm text-gray-400">AI 生成 | 电子朋克</p>
+                                </div>
+                                <button class="w-10 h-10 bg-gradient-to-r from-pink-500 to-cyan-500 rounded-full flex items-center justify-center text-black song-btn" data-index="0">
+                                    <i class="fa fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- 歌曲 2 -->
+                        <div class="bg-gray-900 rounded-lg p-4 border border-cyan-500/30 hover:border-cyan-500 transition-colors">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-cyan-500 rounded-md flex items-center justify-center mr-4">
+                                    <i class="fa fa-music text-black text-xl"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold">机械心脏</h4>
+                                    <p class="text-sm text-gray-400">AI 生成 | 工业摇滚</p>
+                                </div>
+                                <button class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center text-gray-400 hover:bg-gradient-to-r hover:from-pink-500 hover:to-cyan-500 hover:text-black transition-colors song-btn" data-index="1">
+                                    <i class="fa fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- 歌曲 3 -->
+                        <div class="bg-gray-900 rounded-lg p-4 border border-cyan-500/30 hover:border-cyan-500 transition-colors">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-cyan-500 rounded-md flex items-center justify-center mr-4">
+                                    <i class="fa fa-music text-black text-xl"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-bold">数字叛逆</h4>
+                                    <p class="text-sm text-gray-400">AI 生成 | 朋克摇滚</p>
+                                </div>
+                                <button class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center text-gray-400 hover:bg-gradient-to-r hover:from-pink-500 hover:to-cyan-500 hover:text-black transition-colors song-btn" data-index="2">
+                                    <i class="fa fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 音频元素 -->
+                    <audio id="audio0" src="aduio/1.MP3.mp3" preload="metadata"></audio>
+                    <audio id="audio1" src="aduio/2 .MP3.mp3" preload="metadata"></audio>
+                    <audio id="audio2" src="aduio/3.MP3.mp3" preload="metadata"></audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">
+                <span class="text-pink-500">关于</span> AIJC
+            </h2>
+            <div class="max-w-3xl mx-auto text-center">
+                <p class="text-gray-300 mb-8">
+                    AIJC 是一个为 20-30 岁年轻人打造的朋克科技风写歌平台，
+                    融合了先进的人工智能技术与前卫的设计理念，
+                    让每个人都能轻松创作出专业水准的音乐作品。
+                </p>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="text-cyan-400 hover:text-pink-500 transition-colors">
+                        <i class="fa fa-github text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-cyan-400 hover:text-pink-500 transition-colors">
+                        <i class="fa fa-twitter text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-cyan-400 hover:text-pink-500 transition-colors">
+                        <i class="fa fa-instagram text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-cyan-400 hover:text-pink-500 transition-colors">
+                        <i class="fa fa-youtube-play text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-black py-8 border-t border-cyan-500/30">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <h2 class="text-xl font-bold text-cyan-400">
+                        <span class="text-pink-500">AI</span>JC
+                    </h2>
+                    <p class="text-sm text-gray-400">© 2026 AIJC. 保留所有权利。</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">隐私政策</a>
+                    <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">使用条款</a>
+                    <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">联系我们</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
